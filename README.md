@@ -52,6 +52,7 @@ flowchart TB
 | ![画板](docs/img/board.png) | ![报告列表](docs/img/report_list.png) |
 | ![测试详情](docs/img/board_detail.png) | ![渗透报告](docs/img/report.png) |
 
+### 系统详细介绍请关注博客：https://www.freebuf.com/articles/web/515137.html
 ## 快速开始
 
 ### 1. 安装依赖
@@ -96,7 +97,7 @@ python extract_offsets.py <flue.dll路径> <版本号>
 
 # 例：python extract_offsets.py C:\WeChat\flue.dll 26513
 ```
-
+温馨提示：测试过程会有图像识别操作，请使用可识图的多模态模型！
 ## 致谢
 
 - [WMPFDebugger](https://github.com/evi0s/WMPFDebugger) 
