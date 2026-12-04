@@ -147,9 +147,9 @@ pip install -r requirements.txt
 
 ```bash
 
-python extract_offsets.py <flue.dll路径> <版本号>
+python flue_universal.py <flue.dll路径> 
 
-# 例：python extract_offsets.py C:\WeChat\flue.dll 26513
+# 例：python flue_universal.py C:\WeChat\flue.dll 
 ```
 温馨提示：测试过程会有图像识别操作，请使用可识图的多模态模型！
 ## 致谢
