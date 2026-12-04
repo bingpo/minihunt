@@ -163,6 +163,8 @@ python flue_universal.py <flue.dll路径>
 
 2.模型api接口支持多模型
 
+3.偏移量自动提取
+
 ## 致谢
 
 - [WMPFDebugger](https://github.com/evi0s/WMPFDebugger) 
