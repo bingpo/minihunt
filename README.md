@@ -157,6 +157,12 @@ python flue_universal.py <flue.dll路径>
 
 2.系统运行时注意本机是否开了vpn或代理工具，这会导致系统代理冲突，无法获取流量！
 
+后期优化：
+
+1.会话增加小程序画面窗口
+
+2.模型api接口支持多模型
+
 ## 致谢
 
 - [WMPFDebugger](https://github.com/evi0s/WMPFDebugger) 
