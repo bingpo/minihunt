@@ -151,9 +151,12 @@ python flue_universal.py <flue.dll路径>
 
 # 例：python flue_universal.py C:\WeChat\flue.dll 
 ```
-温馨提示:1.测试过程会有图像识别操作，请使用可识图的多模态模型！
+温馨提示:
 
-         2.系统运行时注意本机是否开了vpn或代理工具，这会导致系统代理冲突，无法获取流量！
+1.测试过程会有图像识别操作，请使用可识图的多模态模型！
+
+2.系统运行时注意本机是否开了vpn或代理工具，这会导致系统代理冲突，无法获取流量！
+
 ## 致谢
 
 - [WMPFDebugger](https://github.com/evi0s/WMPFDebugger) 
